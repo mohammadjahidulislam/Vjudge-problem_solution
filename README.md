@@ -91,6 +91,30 @@ public class Main {
 
 ## Problem 2
 
+All integers from 
+l
+l to 
+r
+r inclusive are written on the board, each exactly once.
+
+We call a number on the board beautiful if it is equal to the sum of all numbers on the board, including this number itself. For example, if the numbers 
+−
+4
+−4, 
+−
+1
+−1, 
+2
+2, 
+3
+3, 
+5
+5 are written on the board, then the number 
+5
+5 is beautiful.
+
+You may erase any numbers from the board, but at least one number must remain. Find the minimum number of numbers that need to be erased so that after that there is at least one beautiful number on the board. It is not necessary to erase any numbers if there is already a beautiful number on the board.
+
 
 ### Java Solution
 

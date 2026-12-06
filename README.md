@@ -28,37 +28,6 @@ Given a string `S`, add the minimum number of characters (at any position) to ma
 
 **Complexity:** about O(n^2) states, each with O(n) string work (n <= 100, T <= 2000).
 
-### Sample
-
-Input:
-
-8
-0 0
-2 6
--5 -3
--2 2
--2 3
--2 5
--6 2
-0 4
-```
-
-Output:
-0
-4
-2
-0
-0
-2
-3
-3
-
-```
-Case 1: 1 aba
-Case 2: 0 aba
-Case 3: 3 abcdcba
-Case 4: 2 abcba
-```
 
 ### Java Solution
 
@@ -122,23 +91,6 @@ public class Main {
 
 ## Problem 2
 
-### Problem
-
-PASTE THE PROBLEM STATEMENT HERE (input format, output format, constraints).
-
-### Sample
-
-Input:
-
-```
-PASTE SAMPLE INPUT
-```
-
-Output:
-
-```
-PASTE SAMPLE OUTPUT
-```
 
 ### Java Solution
 

@@ -32,15 +32,26 @@ Given a string `S`, add the minimum number of characters (at any position) to ma
 
 Input:
 
-```
-4
-ab
-aba
-abcd
-bca
+8
+0 0
+2 6
+-5 -3
+-2 2
+-2 3
+-2 5
+-6 2
+0 4
 ```
 
 Output:
+0
+4
+2
+0
+0
+2
+3
+3
 
 ```
 Case 1: 1 aba

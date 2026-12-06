@@ -4,7 +4,7 @@
 |---|---|
 | **Name** | Md Jahidul Islam |
 | **Student ID** | IT24018 |
-| **Department** | YOUR DEPARTMENT HERE |
+| **Department** | ICT |
 | **University** | Mawlana Bhashani Science and Technology University |
 | **GitHub** | https://github.com/mohammadjahidulislam |
 

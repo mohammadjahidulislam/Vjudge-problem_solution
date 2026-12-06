@@ -107,60 +107,7 @@ public class Main {
 }
 ```
 
-### C++ Solution
 
-```cpp
-#include <bits/stdc++.h>
-using namespace std;
-
-static string dp[101][101];
-
-static bool better(const string &a, const string &b) {
-    if (a.size() != b.size()) return a.size() < b.size();
-    return a < b;
-}
-
-int main() {
-    int T;
-    cin >> T;
-    for (int tc = 1; tc <= T; tc++) {
-        string s;
-        cin >> s;
-        int n = s.size();
-
-        for (int len = 1; len <= n; len++) {
-            for (int i = 0; i + len - 1 < n; i++) {
-                int j = i + len - 1;
-                if (len == 1) {
-                    dp[i][j] = string(1, s[i]);
-                    continue;
-                }
-                string best;
-                bool has = false;
-
-                if (s[i] == s[j]) {
-                    string inner = (len == 2) ? "" : dp[i + 1][j - 1];
-                    best = s[i] + inner + s[j];
-                    has = true;
-                }
-                string c1 = s[i] + dp[i + 1][j] + s[i];
-                if (!has || better(c1, best)) { best = c1; has = true; }
-
-                string c2 = s[j] + dp[i][j - 1] + s[j];
-                if (better(c2, best)) best = c2;
-
-                dp[i][j] = best;
-            }
-        }
-
-        const string &Y = dp[0][n - 1];
-        cout << "Case " << tc << ": " << (int)(Y.size() - n) << " " << Y << "\n";
-    }
-    return 0;
-}
-```
-
----
 
 ## Problem 2
 
